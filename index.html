@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff5f6d,#ffc371);
+font-family:Arial, sans-serif;
+overflow:hidden;
+}
+.box{
+background:white;
+padding:25px;
+border-radius:15px;
+text-align:center;
+width:90%;
+max-width:350px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+h1{color:#ff3366;}
+button{
+padding:12px 25px;
+margin:10px;
+font-size:16px;
+border:none;
+border-radius:25px;
+cursor:pointer;
+}
+#yes{
+background:#ff3366;
+color:white;
+}
+#no{
+background:#ddd;
+position:absolute;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h1>Hey ❤️</h1>
+<p>
+Pooja jiiiiiii,<br><br>
+Will you be mine forever? 💖
+</p>
+<button id="yes" onclick="yesClick()">YES 😍</button>
+</div>
+
+<button id="no">NO 🙈</button>
+
+<script>
+const noBtn=document.getElementById("no");
+noBtn.addEventListener("mouseover",()=>{
+const x=Math.random()*(window.innerWidth-100);
+const y=Math.random()*(window.innerHeight-50);
+noBtn.style.left=x+"px";
+noBtn.style.top=y+"px";
+});
+function yesClick(){
+document.body.innerHTML=`
+<div style="
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(135deg,#ff5f6d,#ffc371);
+color:white;
+font-family:Arial;
+padding:20px;">
+<h1>I Love You Too meri jann😘😘😘 ❤️😍<br><br>– Jatin 💖</h1>
+</div>`;
+}
+</script>
+
+</body>
+</html>
